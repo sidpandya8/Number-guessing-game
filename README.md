@@ -6,7 +6,7 @@ from 1 to 100, and you keep guessing until you get it right.
 ## Features
 - "Too low" and "Too high" hints after each guess
 - Handles invalid input (like letters) without crashing
-
+- Counts how many guesses you took
 ## How to run
 1. Install Python 3
 2. Download or clone this repo
